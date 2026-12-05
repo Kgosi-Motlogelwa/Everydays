@@ -6,10 +6,10 @@ By Chief
 
 5 December 2026
 <!-- controllables:2026-12-05:start -->
-<!-- controllables:2026-12-05:revision:4 -->
-1st8000days: 1/8
+<!-- controllables:2026-12-05:revision:5 -->
+1st8000days: 2/8
 - [x] Deliberate learning
-- [ ] Social connection
+- [x] Social connection · 1 action
 - [ ] Professional outreach
 - [ ] Setswana
 - [ ] Physical training
@@ -18,6 +18,7 @@ By Chief
 - [ ] Sleep discipline
 Learning: 92 min. Exercise: 0 min. Setswana: 0 min.
 <!-- controllables:2026-12-05:end -->
+Social connection: +1 action. <!-- controllable-entry:26cfc6aa-a2bc-470a-bc4d-e47c278ccf34 -->
 
 4 December 2026
 <!-- controllables:2026-12-04:start -->
