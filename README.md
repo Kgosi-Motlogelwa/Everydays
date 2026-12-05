@@ -4,6 +4,21 @@
 By Chief
 
 
+5 December 2026
+<!-- controllables:2026-12-05:start -->
+<!-- controllables:2026-12-05:revision:1 -->
+1st8000days: 1/8
+- [x] Deliberate learning
+- [ ] Social connection
+- [ ] Professional outreach
+- [ ] Setswana
+- [ ] Physical training
+- [ ] Nutrition
+- [ ] Dental hygiene
+- [ ] Sleep discipline
+Learning: 2 min. Exercise: 0 min. Setswana: 0 min.
+<!-- controllables:2026-12-05:end -->
+
 4 December 2026
 <!-- controllables:2026-12-04:start -->
 <!-- controllables:2026-12-04:revision:1 -->
