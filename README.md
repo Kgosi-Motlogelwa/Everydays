@@ -4,6 +4,9 @@
 By Chief
 
 
+6 December 2026
+Dental hygiene: completed. <!-- daily-milestone:2026-12-06:dental -->
+
 5 December 2026
 <!-- controllables:2026-12-05:start -->
 <!-- controllables:2026-12-05:revision:9 -->
