@@ -6,7 +6,7 @@ By Chief
 
 5 December 2026
 <!-- controllables:2026-12-05:start -->
-<!-- controllables:2026-12-05:revision:2 -->
+<!-- controllables:2026-12-05:revision:3 -->
 1st8000days: 1/8
 - [x] Deliberate learning
 - [ ] Social connection
@@ -16,7 +16,7 @@ By Chief
 - [ ] Nutrition
 - [ ] Dental hygiene
 - [ ] Sleep discipline
-Learning: 32 min. Exercise: 0 min. Setswana: 0 min.
+Learning: 62 min. Exercise: 0 min. Setswana: 0 min.
 <!-- controllables:2026-12-05:end -->
 
 4 December 2026
