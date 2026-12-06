@@ -5,6 +5,7 @@ By Chief
 
 
 6 December 2026
+Physical training: 2 min. <!-- daily-milestone:2026-12-06:training -->
 Nutrition: completed. <!-- daily-milestone:2026-12-06:foodlog -->
 Setswana: 2 min. <!-- daily-milestone:2026-12-06:setswana -->
 Social connection: completed. <!-- daily-milestone:2026-12-06:social -->
