@@ -5,6 +5,7 @@ By Chief
 
 
 6 December 2026
+Social connection: completed. <!-- daily-milestone:2026-12-06:social -->
 Dental hygiene: completed. <!-- daily-milestone:2026-12-06:dental -->
 
 5 December 2026
