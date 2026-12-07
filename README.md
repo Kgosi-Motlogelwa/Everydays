@@ -5,6 +5,7 @@ By Chief
 
 
 7 December 2026
+Social connection: completed. <!-- daily-milestone:2026-12-07:social -->
 Physical training: 2 min. <!-- daily-milestone:2026-12-07:training -->
 Nutrition: completed. <!-- daily-milestone:2026-12-07:foodlog -->
 
