@@ -4,6 +4,9 @@
 By Chief
 
 
+7 December 2026
+Nutrition: completed. <!-- daily-milestone:2026-12-07:foodlog -->
+
 6 December 2026
 Physical training: 2 min. <!-- daily-milestone:2026-12-06:training -->
 Nutrition: completed. <!-- daily-milestone:2026-12-06:foodlog -->
