@@ -5,6 +5,7 @@ By Chief
 
 
 13 December 2026
+Weight: completed. <!-- daily-milestone:2026-12-13:weight -->
 Sleep discipline: completed. <!-- daily-milestone:2026-12-13:sleep -->
 
 7 December 2026
