@@ -5,6 +5,7 @@ By Chief
 
 
 13 December 2026
+Physical training: 2 min. <!-- daily-milestone:2026-12-13:training -->
 Social connection: completed. <!-- daily-milestone:2026-12-13:social -->
 Weight: completed. <!-- daily-milestone:2026-12-13:weight -->
 Sleep discipline: completed. <!-- daily-milestone:2026-12-13:sleep -->
