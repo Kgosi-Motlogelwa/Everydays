@@ -4,6 +4,9 @@
 By Chief
 
 
+13 December 2026
+Sleep discipline: completed. <!-- daily-milestone:2026-12-13:sleep -->
+
 7 December 2026
 Social connection: completed. <!-- daily-milestone:2026-12-07:social -->
 Physical training: 2 min. <!-- daily-milestone:2026-12-07:training -->
