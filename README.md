@@ -5,6 +5,7 @@ By Chief
 
 
 14 December 2026
+Physical training: 2 min. <!-- daily-milestone:2026-12-14:training -->
 Disciplined Nutrition: completed. <!-- daily-milestone:2026-12-14:foodlog -->
 Social connection: completed. <!-- daily-milestone:2026-12-14:social -->
 Weight: completed. <!-- daily-milestone:2026-12-14:weight -->
