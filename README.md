@@ -4,6 +4,9 @@
 By Chief
 
 
+14 December 2026
+Weight: completed. <!-- daily-milestone:2026-12-14:weight -->
+
 13 December 2026
 Physical training: 2 min. <!-- daily-milestone:2026-12-13:training -->
 Social connection: completed. <!-- daily-milestone:2026-12-13:social -->
