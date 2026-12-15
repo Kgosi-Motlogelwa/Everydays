@@ -4,6 +4,9 @@
 By Chief
 
 
+15 December 2026
+Weight: completed. <!-- daily-milestone:2026-12-15:weight -->
+
 14 December 2026
 Setswana: 2 min. <!-- daily-milestone:2026-12-14:setswana -->
 Physical training: 2 min. <!-- daily-milestone:2026-12-14:training -->
