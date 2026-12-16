@@ -5,6 +5,7 @@ By Chief
 
 
 17 December 2026
+Weight: completed. <!-- daily-milestone:2026-12-17:weight -->
 Dental hygiene: completed. <!-- daily-milestone:2026-12-17:dental -->
 
 16 December 2026
