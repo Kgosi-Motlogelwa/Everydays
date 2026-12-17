@@ -5,6 +5,7 @@ By Chief
 
 
 17 December 2026
+Social connection: completed. <!-- daily-milestone:2026-12-17:social -->
 Physical training: 2 min. <!-- daily-milestone:2026-12-17:training -->
 Weight: completed. <!-- daily-milestone:2026-12-17:weight -->
 Dental hygiene: completed. <!-- daily-milestone:2026-12-17:dental -->
