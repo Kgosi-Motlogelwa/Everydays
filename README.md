@@ -5,6 +5,7 @@ By Chief
 
 
 17 December 2026
+Night Time Food: completed. <!-- daily-milestone:2026-12-17:foodlog -->
 Caloric Deficit: completed. <!-- daily-milestone:2026-12-17:deficit -->
 Setswana: 2 min. <!-- daily-milestone:2026-12-17:setswana -->
 Social connection: completed. <!-- daily-milestone:2026-12-17:social -->
