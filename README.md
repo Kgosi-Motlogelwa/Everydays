@@ -5,6 +5,7 @@ By Chief
 
 
 18 December 2026
+Setswana: 2 min. <!-- daily-milestone:2026-12-18:setswana -->
 Weight: completed. <!-- daily-milestone:2026-12-18:weight -->
 Social connection: completed. <!-- daily-milestone:2026-12-18:social -->
 Sleep & Plan Discipline: completed. <!-- daily-milestone:2026-12-18:sleep -->
