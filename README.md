@@ -5,6 +5,7 @@ By Chief
 
 
 18 December 2026
+Night Time Food: completed. <!-- daily-milestone:2026-12-18:foodlog -->
 Dental hygiene: completed. <!-- daily-milestone:2026-12-18:dental -->
 Setswana: 2 min. <!-- daily-milestone:2026-12-18:setswana -->
 Weight: completed. <!-- daily-milestone:2026-12-18:weight -->
