@@ -4,6 +4,9 @@
 By Chief
 
 
+18 December 2026
+Physical training: 2 min. <!-- daily-milestone:2026-12-18:training -->
+
 17 December 2026
 Night Time Food: completed. <!-- daily-milestone:2026-12-17:foodlog -->
 Caloric Deficit: completed. <!-- daily-milestone:2026-12-17:deficit -->
