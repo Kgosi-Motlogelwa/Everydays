@@ -5,6 +5,7 @@ By Chief
 
 
 18 December 2026
+Sleep & Plan Discipline: completed. <!-- daily-milestone:2026-12-18:sleep -->
 Physical training: 2 min. <!-- daily-milestone:2026-12-18:training -->
 
 17 December 2026
