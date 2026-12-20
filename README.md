@@ -4,6 +4,9 @@
 By Chief
 
 
+20 December 2026
+Sleep & Plan Discipline: completed. <!-- daily-milestone:2026-12-20:sleep -->
+
 19 December 2026
 Dental hygiene: completed. <!-- daily-milestone:2026-12-19:dental -->
 Social connection: completed. <!-- daily-milestone:2026-12-19:social -->
