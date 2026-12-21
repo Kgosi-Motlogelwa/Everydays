@@ -5,6 +5,7 @@ By Chief
 
 
 21 December 2026
+Social connection: completed. <!-- daily-milestone:2026-12-21:social -->
 Weight: completed. <!-- daily-milestone:2026-12-21:weight -->
 Dental hygiene: completed. <!-- daily-milestone:2026-12-21:dental -->
 
