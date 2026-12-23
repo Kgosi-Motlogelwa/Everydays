@@ -5,6 +5,7 @@ By Chief
 
 
 23 December 2026
+Sleep & Plan Discipline: completed. <!-- daily-milestone:2026-12-23:sleep -->
 Social connection: completed. <!-- daily-milestone:2026-12-23:social -->
 Weight: completed. <!-- daily-milestone:2026-12-23:weight -->
 
