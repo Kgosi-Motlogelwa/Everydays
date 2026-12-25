@@ -4,6 +4,9 @@
 By Chief
 
 
+25 December 2026
+Weight: completed. <!-- daily-milestone:2026-12-25:weight -->
+
 24 December 2026
 Social connection: completed. <!-- daily-milestone:2026-12-24:social -->
 Weight: completed. <!-- daily-milestone:2026-12-24:weight -->
