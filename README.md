@@ -4,6 +4,9 @@
 By Chief
 
 
+1 January 2027
+Weight: completed. <!-- daily-milestone:2027-01-01:weight -->
+
 31 December 2026
 Weight: completed. <!-- daily-milestone:2026-12-31:weight -->
 
