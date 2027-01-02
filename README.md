@@ -5,6 +5,7 @@ By Chief
 
 
 2 January 2027
+Social connection: completed. <!-- daily-milestone:2027-01-02:social -->
 Weight: completed. <!-- daily-milestone:2027-01-02:weight -->
 
 1 January 2027
