@@ -4,6 +4,9 @@
 By Chief
 
 
+2 January 2027
+Weight: completed. <!-- daily-milestone:2027-01-02:weight -->
+
 1 January 2027
 Dental hygiene: completed. <!-- daily-milestone:2027-01-01:dental -->
 Social connection: completed. <!-- daily-milestone:2027-01-01:social -->
